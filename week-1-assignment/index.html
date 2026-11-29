@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>My Profile Card</title>
+
+    <!-- Connect CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dark-mode">
+
+    <div class="container">
+
+        <!-- Theme Buttons -->
+        <div class="theme-buttons">
+
+            <button onclick="setLight()">
+                ☀️ Light
+            </button>
+
+            <button onclick="setDark()">
+                🌙 Dark
+            </button>
+
+        </div>
+
+
+        <!-- Profile Card -->
+        <div class="card">
+
+            <!-- Profile Image -->
+            <div class="profile-image">
+
+                <img src="dark.jpg"
+                     alt="Dark Profile"
+                     class="dark-image">
+
+                <img src="light.jpg"
+                     alt="Light Profile"
+                     class="light-image">
+
+            </div>
+
+
+            <!-- Availability Status -->
+            <p class="status">
+                <span class="dot"></span>
+                Available for Projects
+            </p>
+
+
+            <!-- Name -->
+            <h1>Tanisha Singh</h1>
+
+
+            <!-- Introduction -->
+            <p class="bio">
+                Driven by curiosity, inspired by innovation... 
+                I believe every great idea begins with imagination.
+                 Exploring technology, creating possibilities, and 
+                 turning challenges into opportunities is what
+                  motivates me..
+            </p>
+
+
+            <!-- Contact Button -->
+            <a href="mailto:yourmail@gmail.com"
+               class="contact">
+                ✉ Get in Touch
+            </a>
+
+
+            <!-- Social Media Icons -->
+            <div class="social-links">
+
+                <a href="https://github.com/"
+                   target="_blank">
+                    <img src="icons/github.png"
+                         alt="GitHub">
+                </a>
+
+                <a href="https://instagram.com/"
+                   target="_blank">
+                    <img src="icons/instagram.png"
+                         alt="Instagram">
+                </a>
+
+                <a href="https://linkedin.com/"
+                   target="_blank">
+                    <img src="icons/linkedin.png"
+                         alt="LinkedIn">
+                </a>
+
+                <a href="mailto:yourmail@gmail.com">
+                    <img src="icons/twitter.png"
+                         alt="Twitter">
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Connect JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+</html>
